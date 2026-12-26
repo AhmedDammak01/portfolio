@@ -1,5 +1,5 @@
 const quiz = [
-  // Chapitre 2 : HTML5
+  
   [
     "Quelle balise affiche le titre dans la barre de titre du navigateur ?",
     ["<h1>", "<header>", "<title>", "<head>"],
@@ -48,7 +48,7 @@ const quiz = [
     3,
     "get place les valeurs dans l’URL, post les cache.",
   ],
-  // Chapitre 3 : CSS3
+ 
   [
     "Quelle méthode est la plus recommandée pour écrire du CSS ?",
     ["L’attribut style des balises", "La balise <style> dans <body>", "Un fichier .css externe", "La balise <style> dans <head>"],
@@ -85,7 +85,7 @@ const quiz = [
     0,
     "L’élément avec le z-index le plus élevé passe au-dessus.",
   ],
-  // Chapitre 4 : JavaScript
+ 
   [
     "Quel attribut de <script> permet d’appeler un fichier JavaScript externe ?",
     ["href", "src", "link", "file"],
