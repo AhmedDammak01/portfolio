@@ -1,0 +1,85 @@
+.album {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3rem;
+  padding: 1.5rem 0;
+}
+.polaroid {
+  width: min(360px, 100%);
+  margin: 0;
+  padding: 14px 14px 8px;
+  background: #fff;
+  rotate: -4deg;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+  transition: 0.3s;
+}
+.polaroid:nth-child(2) {
+  rotate: 3deg;
+  margin-top: 3rem;
+}
+.polaroid:hover {
+  rotate: 0deg;
+  scale: 1.04;
+}
+.zone {
+  position: relative;
+  aspect-ratio: 16/10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #5d716b;
+  color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.zone i {
+  font-size: 2rem;
+}
+.zone img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.polaroid figcaption {
+  padding: 0.8rem;
+  color: #10231d;
+  font-weight: 600;
+}
+.qualites .card-x {
+  text-align: center;
+  margin: 0;
+}
+.qualites i {
+  font-size: 2rem;
+  color: #2dd4a7;
+}
+.langues {
+  width: 100%;
+  background: #0b1815;
+  border: 1px solid #1d3a33;
+  border-collapse: collapse;
+}
+.langues th,
+.langues td {
+  padding: 0.8rem 1.2rem;
+  border-bottom: 1px solid #1d3a33;
+}
+.langues thead {
+  color: #2dd4a7;
+}
+.langues tbody th {
+  color: #fff;
+}
+.langues i {
+  color: #2dd4a7;
+  margin-right: 0.4rem;
+}
+@media (max-width: 576px) {
+  .polaroid:nth-child(2) {
+    margin-top: 0;
+  }
+}

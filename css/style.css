@@ -1,0 +1,258 @@
+body {
+  background:
+    radial-gradient(circle at 85% 0, rgba(16, 150, 115, 0.22), transparent 40%) fixed,
+    #030a08;
+  color: #b4c8c2;
+  font:
+    1.08rem/1.65 "Source Sans 3",
+    sans-serif;
+  padding-top: 72px;
+  isolation: isolate;
+}
+h1,
+h2,
+h3,
+h4,
+.navbar-brand,
+.navbar-brand:hover {
+  font-family: Sora, sans-serif;
+  color: #fff;
+}
+h1 {
+  font-size: clamp(1.9rem, 5vw, 3rem);
+}
+h2 {
+  font-size: 1.3rem;
+}
+h3,
+h4 {
+  font-size: 1rem;
+}
+h3,
+a,
+summary,
+time {
+  color: #2dd4a7;
+}
+main {
+  min-height: 70vh;
+  padding-bottom: 4rem;
+}
+.intro {
+  padding: 3rem 0 1.5rem;
+}
+.navbar {
+  background: #030a08;
+  border-bottom: 1px solid #1d3a33;
+}
+.navbar .nav-link {
+  color: #b4c8c2;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #2dd4a7;
+}
+.card-x,
+.stat,
+.tile,
+.skill-row,
+.project,
+fieldset {
+  background: #0b1815;
+  border: 1px solid #1d3a33;
+  border-radius: 14px;
+  padding: 1.3rem;
+  margin-bottom: 1rem;
+}
+.btn-main,
+.btn-line {
+  border: 1px solid #2dd4a7;
+  border-radius: 30px;
+  padding: 0.55rem 1.2rem;
+  text-decoration: none;
+}
+.btn-main,
+.btn-main:hover {
+  background: #2dd4a7;
+  color: #032019;
+  border-color: #2dd4a7;
+}
+.btn-line,
+.btn-line:hover {
+  color: #2dd4a7;
+}
+.social {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.3rem;
+}
+.timeline {
+  border-left: 2px solid #2dd4a7;
+  margin-left: 0.4rem;
+}
+.timeline article {
+  position: relative;
+  padding: 0 0 2rem 1.8rem;
+}
+.timeline article::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 7px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #2dd4a7;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+.chips li {
+  border: 1px solid #1d3a33;
+  border-radius: 30px;
+  padding: 0.2rem 0.8rem;
+  color: #fff;
+}
+.shot {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+.grid > img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.grid .card-x img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+label,
+legend {
+  color: #fff;
+}
+.narrow,
+#quizForm {
+  max-width: 720px;
+}
+.error,
+.bad {
+  color: #f87171;
+}
+footer {
+  background: #0b1815;
+  padding: 1.5rem 0;
+}
+:focus-visible {
+  outline: 2px solid #2dd4a7;
+  outline-offset: 3px;
+}
+.fab {
+  position: fixed;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid #2dd4a7;
+  background: #0b1815;
+  color: #2dd4a7;
+  z-index: 1500;
+  right: 18px;
+  bottom: 18px;
+}
+.zoom {
+  cursor: zoom-in;
+}
+dialog.lightbox {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+.lightbox img {
+  max-width: 92vw;
+  max-height: 90vh;
+}
+.lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.9);
+}
+.ciel {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.ciel span {
+  position: absolute;
+  border-radius: 50%;
+  background: #2dd4a7;
+  box-shadow: 0 0 6px #2dd4a7;
+  animation: monter linear infinite alternate;
+}
+@keyframes monter {
+  from {
+    opacity: 0.15;
+  }
+  to {
+    transform: translateY(-90px);
+    opacity: 0.8;
+  }
+}
+.timeline article {
+  background: #0b1815;
+  border: 1px solid #1d3a33;
+  border-radius: 14px;
+  padding: 1.3rem;
+  margin: 0 0 1.5rem 1.6rem;
+}
+.timeline article::before {
+  left: calc(-1.6rem - 8px);
+  top: 1.6rem;
+}
+.contain {
+  object-fit: contain !important;
+  background: #fff;
+  padding: 1.5rem;
+}
+main img:not(.photo-detouree) {
+  transition:
+    transform 0.3s,
+    filter 0.3s;
+}
+main img:not(.photo-detouree):hover {
+  transform: scale(1.03);
+  filter: brightness(1.08);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ciel span {
+    animation: none;
+  }
+  main img {
+    transition: none !important;
+  }
+}
+.form-control,
+.form-control:focus {
+  background: #0b1815;
+  color: #fff;
+  border-color: #1d3a33;
+}
+.form-control:focus {
+  border-color: #2dd4a7;
+  box-shadow: 0 0 0 0.2rem rgba(45, 212, 167, 0.25);
+}
+.form-control::placeholder {
+  color: #b4c8c2;
+}

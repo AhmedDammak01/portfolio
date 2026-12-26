@@ -1,0 +1,6 @@
+.photo-diplome img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 14px;
+  border: 1px solid #1d3a33;
+}

@@ -1,0 +1,15 @@
+label {
+  margin-top: 0.8rem;
+}
+.error {
+  display: block;
+  min-height: 1.4rem;
+}
+.feedback {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+.astra {
+  width: 100%;
+  max-width: 420px;
+}

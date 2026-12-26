@@ -1,0 +1,50 @@
+.hero {
+  padding: 3rem 0;
+}
+.role {
+  font:
+    500 1.2rem/1.5 Sora,
+    sans-serif;
+  color: #2dd4a7;
+  min-height: 2rem;
+}
+.photo-detouree {
+  width: 100%;
+  max-width: 400px;
+  -webkit-mask-image: linear-gradient(#000 82%, transparent);
+  mask-image: linear-gradient(#000 82%, transparent);
+}
+.hero .social {
+  margin-top: 1.5rem;
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: #b4c8c2;
+}
+.stat strong {
+  font:
+    700 1.6rem Sora,
+    sans-serif;
+  color: #fff;
+}
+.stat:hover {
+  border-color: #2dd4a7;
+}
+.photo-zone {
+  position: relative;
+  max-width: 440px;
+  margin: auto;
+  padding-top: 20px;
+}
+.forme {
+  position: absolute;
+  inset: 14% 0 8%;
+  background: linear-gradient(100deg, #fddc55, #ffa552);
+  border-radius: 38% 62% 55% 45% / 45% 40% 60% 55%;
+}
+.photo-detouree {
+  position: relative;
+}
