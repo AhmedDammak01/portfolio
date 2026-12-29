@@ -6,12 +6,12 @@ const events = [
     "Découverte des tendances technologiques.",
     "Une conférence sur les nouvelles technologies et l'intelligence artificielle, pour découvrir les innovations numériques et échanger.",
   ],
- [
-    "ATIC 2.0",
-    "Conférence",
+  [
+    "IEEE Xtreme 18.0",
+    "Compétition académique",
     "atic2.jpeg",
-    "Découverte des tendances technologiques.",
-    "Participation à l'AfroTech Intelligence Congress 2.0, une conférence dédiée aux nouvelles technologies, à l'intelligence artificielle et aux innovations numériques."
+    "Résolution de défis algorithmiques en équipe.",
+    "Compétition internationale de programmation organisée par IEEE, autour de la logique et des structures de données.",
   ],
   [
     "IIT CrackCode 1.0",

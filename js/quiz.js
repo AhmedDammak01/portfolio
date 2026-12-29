@@ -1,5 +1,5 @@
+
 const quiz = [
-  
   [
     "Quelle balise affiche le titre dans la barre de titre du navigateur ?",
     ["<h1>", "<header>", "<title>", "<head>"],
@@ -48,7 +48,6 @@ const quiz = [
     3,
     "get place les valeurs dans l’URL, post les cache.",
   ],
- 
   [
     "Quelle méthode est la plus recommandée pour écrire du CSS ?",
     ["L’attribut style des balises", "La balise <style> dans <body>", "Un fichier .css externe", "La balise <style> dans <head>"],
@@ -85,7 +84,6 @@ const quiz = [
     0,
     "L’élément avec le z-index le plus élevé passe au-dessus.",
   ],
- 
   [
     "Quel attribut de <script> permet d’appeler un fichier JavaScript externe ?",
     ["href", "src", "link", "file"],
@@ -123,74 +121,92 @@ const quiz = [
     "On écrit « click » sans « on », et on passe la fonction sans parenthèses.",
   ],
 ];
+
 let submitted = false;
+
 const box = document.getElementById("questions");
 
-// Construction des questions (textContent affiche les balises comme du texte)
-function add(parent, tag, text) {
-  const el = document.createElement(tag);
-  el.textContent = text || "";
-  parent.appendChild(el);
-  return el;
-}
 quiz.forEach(function (q, i) {
-  const set = add(box, "fieldset");
-  add(set, "legend", i + 1 + ". " + q[0]);
+  const fieldset = document.createElement("fieldset");
+  const legend = document.createElement("legend");
+
+  legend.textContent = (i + 1) + ". " + q[0];
+  fieldset.appendChild(legend);
+
   q[1].forEach(function (choice, j) {
-    const label = add(set, "label");
-    const radio = add(label, "input");
+    const label = document.createElement("label");
+    const radio = document.createElement("input");
+
     radio.type = "radio";
     radio.name = "q" + i;
     radio.value = j;
+
+    label.appendChild(radio);
     label.appendChild(document.createTextNode(" " + choice));
+    fieldset.appendChild(label);
   });
+
+  box.appendChild(fieldset);
 });
 
-// Validation, score et correction
-document.getElementById("quizForm").addEventListener("submit", function (event) {
+// Valider le quiz
+document.getElementById("quizForm").onsubmit = function (event) {
   event.preventDefault();
+
   if (submitted) return;
+
   const message = document.getElementById("quizMessage");
-  const answers = quiz.map(function (q, i) {
-    return document.querySelector("input[name=q" + i + "]:checked");
+  const answers = [];
+
+  quiz.forEach(function (q, i) {
+    answers.push(document.querySelector('input[name="q' + i + '"]:checked'));
   });
-  if (answers.indexOf(null) !== -1) {
-    message.textContent =
-      "Répondez à toutes les questions (la " + (answers.indexOf(null) + 1) + " est vide).";
+
+  const vide = answers.indexOf(null);
+
+  if (vide !== -1) {
+    message.textContent = "Répondez à toutes les questions (la " + (vide + 1) + " est vide).";
     return;
   }
+
   submitted = true;
+
   let score = 0;
+
   quiz.forEach(function (q, i) {
     const ok = Number(answers[i].value) === q[2];
+
     if (ok) score++;
-    const result = add(
-      box.children[i],
-      "p",
-      (ok ? "Correct. " : "Incorrect. ") + "Bonne réponse : " + q[1][q[2]] + ". " + q[3],
-    );
+
+    const result = document.createElement("p");
+
+    result.textContent =
+      (ok ? "Correct. " : "Incorrect. ") +
+      "Bonne réponse : " + q[1][q[2]] + ". " + q[3];
+
     result.className = "feedback " + (ok ? "good" : "bad");
+
+    box.children[i].appendChild(result);
     box.children[i].disabled = true;
   });
+
   message.textContent =
     "Score final : " +
-    Math.round((score / quiz.length) * 100) +
-    " % (" +
-    score +
-    "/" +
-    quiz.length +
-    ")";
+    Math.round(score / quiz.length * 100) +
+    " % (" + score + "/" + quiz.length + ")";
+
   document.getElementById("validate").disabled = true;
-});
+};
 
 // Barre de progression
-document.getElementById("quizForm").addEventListener("change", function () {
+document.getElementById("quizForm").onchange = function () {
   const n = document.querySelectorAll("#questions input:checked").length;
+
   document.getElementById("progress").value = n;
   document.getElementById("count").textContent = n + " / " + quiz.length;
-});
-// Recommencer : on recharge la page
-document.getElementById("retry").addEventListener("click", function () {
-  document.getElementById("quizForm").reset();
+};
+
+// Recommencer
+document.getElementById("retry").onclick = function () {
   location.reload();
-});
+};

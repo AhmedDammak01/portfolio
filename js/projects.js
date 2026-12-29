@@ -71,10 +71,10 @@ function liste(t) {
 document.getElementById("projectsContainer").innerHTML = projects
   .map(function (p) {
     const lien = p.github
-      ? `<a class="btn btn-main" href="${p.github}" target="_blank" rel="noopener"><i class="bi bi-github"></i> Voir sur GitHub</a>`
+      ? `<a class="btn btn-main" href="${p.github}" target="_blank" ><i class="bi bi-github"></i> Voir sur GitHub</a>`
       : `<span class="btn btn-line disabled"><i class="bi bi-github"></i> </span>`;
     return `<article class="project">
-    <div class="cadre"><img src="${p.image}" alt="${p.title}" onerror="this.outerHTML='<p class=&quot;vide&quot;>Capture à ajouter</p>'"></div>
+    <div class="cadre"><img src="${p.image}" alt="${p.title}" ></div>
     <div class="corps">
       <h2>${p.title}</h2>
       <h3>${p.contexte}</h3>

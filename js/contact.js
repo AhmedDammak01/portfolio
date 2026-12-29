@@ -1,4 +1,3 @@
-// Validation du formulaire. Aucun serveur : rien n'est envoyé par le site.
 document.getElementById("contactForm").addEventListener("submit", function (event) {
   event.preventDefault();
   const rules = { name: 2, email: 5, subject: 3, message: 10 }; // longueurs minimales
