@@ -10,7 +10,6 @@
   margin: 0;
   padding: 0;
   overflow: hidden;
-  transition: border-color 0.25s;
 }
 .project:hover {
   border-color: #2dd4a7;
@@ -18,7 +17,7 @@
 .cadre {
   aspect-ratio: 16/9;
   overflow: hidden;
-  background: #fff;
+ 
 }
 .cadre img {
   width: 100%;
@@ -28,12 +27,4 @@
 }
 .corps {
   padding: 1.3rem;
-}
-.cadre .vide {
-  display: grid;
-  place-items: center;
-  height: 100%;
-  margin: 0;
-  background: #1d3a33;
-  color: #fff;
 }

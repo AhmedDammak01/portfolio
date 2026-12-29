@@ -3,9 +3,9 @@ body {
     radial-gradient(circle at 85% 0, rgba(16, 150, 115, 0.22), transparent 40%) fixed,
     #030a08;
   color: #b4c8c2;
-  font:
-    1.08rem/1.65 "Source Sans 3",
-    sans-serif;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  font-family: "Source Sans 3", sans-serif;
   padding-top: 72px;
   isolation: isolate;
 }
@@ -31,7 +31,8 @@ h4 {
 h3,
 a,
 summary,
-time {
+
+.time {
   color: #2dd4a7;
 }
 main {
@@ -69,7 +70,6 @@ fieldset {
   border: 1px solid #2dd4a7;
   border-radius: 30px;
   padding: 0.55rem 1.2rem;
-  text-decoration: none;
 }
 .btn-main,
 .btn-main:hover {
@@ -88,17 +88,15 @@ fieldset {
 }
 .timeline {
   border-left: 2px solid #2dd4a7;
-  margin-left: 0.4rem;
+  
 }
 .timeline article {
   position: relative;
-  padding: 0 0 2rem 1.8rem;
+  
 }
 .timeline article::before {
-  content: "";
+  content:"";
   position: absolute;
-  left: -7px;
-  top: 7px;
   width: 12px;
   height: 12px;
   border-radius: 50%;
@@ -140,6 +138,7 @@ fieldset {
   border-radius: 10px;
   margin-bottom: 1rem;
 }
+
 label,
 legend {
   color: #fff;
