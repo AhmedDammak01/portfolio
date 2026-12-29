@@ -1,37 +1,64 @@
 <!doctype html>
 <html lang="fr">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <title>Compétences | Ahmed Dammak</title>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/skills.css" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/skills.css">
   </head>
+
   <body>
+
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar navbar-expand-xl fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">Ahmed Dammak</a>
+
+          <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu"
+            aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+              <li class="nav-item"><a class="nav-link" href="education.html">Formation</a></li>
+              <li class="nav-item"><a class="nav-link" href="skills.html">Compétences</a></li>
+              <li class="nav-item"><a class="nav-link" href="experience.html">Expérience</a></li>
+              <li class="nav-item"><a class="nav-link" href="events.html">Événements</a></li>
+              <li class="nav-item"><a class="nav-link" href="projects.html">Projets</a></li>
+              <li class="nav-item"><a class="nav-link" href="interests.html">Intérêts</a></li>
+              <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenu -->
     <main class="container">
       <section class="intro">
         <h1>Compétences techniques</h1>
         <p>Les technologies que j’utilise.</p>
       </section>
+
       <input
         id="search"
         type="search"
         class="form-control narrow mb-3"
         placeholder="Rechercher une compétence"
         aria-label="Rechercher une compétence"
-      />
+      >
+
       <section class="skill-row">
         <h2><i class="bi bi-code-slash"></i> Langages de programmation</h2>
         <ul class="chips">
@@ -44,6 +71,7 @@
           <li>JavaScript</li>
         </ul>
       </section>
+
       <section class="skill-row">
         <h2><i class="bi bi-window"></i> Frontend</h2>
         <ul class="chips">
@@ -53,6 +81,7 @@
           <li>Dart</li>
         </ul>
       </section>
+
       <section class="skill-row">
         <h2><i class="bi bi-server"></i> Backend</h2>
         <ul class="chips">
@@ -62,6 +91,7 @@
           <li>C</li>
         </ul>
       </section>
+
       <section class="skill-row">
         <h2><i class="bi bi-boxes"></i> Frameworks</h2>
         <ul class="chips">
@@ -72,6 +102,7 @@
           <li>ASP.NET</li>
         </ul>
       </section>
+
       <section class="skill-row">
         <h2><i class="bi bi-database"></i> Bases de données</h2>
         <ul class="chips">
@@ -80,6 +111,7 @@
           <li>Oracle</li>
         </ul>
       </section>
+
       <section class="skill-row">
         <h2><i class="bi bi-bar-chart"></i> Data, BI et cloud</h2>
         <ul class="chips">
@@ -89,6 +121,7 @@
           <li>AWS</li>
         </ul>
       </section>
+
       <section class="skill-row">
         <h2><i class="bi bi-tools"></i> Outils de développement</h2>
         <ul class="chips">
@@ -99,13 +132,15 @@
           <li>Swagger</li>
         </ul>
       </section>
+
       <section class="skill-row">
         <h2><i class="bi bi-pc-display"></i> Systèmes d’exploitation</h2>
         <ul class="chips">
           <li>Linux</li>
-          <li>windows</li>
+          <li>Windows</li>
         </ul>
       </section>
+
       <section class="skill-row">
         <h2><i class="bi bi-arrow-repeat"></i> Méthodologies</h2>
         <ul class="chips">
@@ -113,7 +148,30 @@
         </ul>
       </section>
     </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <p class="m-0">© 2026 Ahmed Dammak, Sfax</p>
+
+        <div class="social">
+          <a href="https://www.linkedin.com/in/ahmed-dammak-459b4b338/" target="_blank" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ahmed.dammak2004@gmail.com" target="_blank" aria-label="E-mail">
+            <i class="bi bi-envelope"></i>
+          </a>
+          <a href="tel:+21625189866" aria-label="Téléphone">
+            <i class="bi bi-telephone"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/app.js"></script>
+
   </body>
 </html>
